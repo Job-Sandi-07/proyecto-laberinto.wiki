@@ -1,4 +1,4 @@
-Fase 1 – Modelo del mapa (matriz + casillas)
+Fase 1 – Modelo del mapa (matriz + casillas) (LISTA)
 
 Objetivo: cumplir con todo lo del mapa y terrenos.
 
