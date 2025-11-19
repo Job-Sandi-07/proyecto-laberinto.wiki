@@ -62,7 +62,10 @@ Exponga métodos como es_transitable_para_jugador(x, y) y es_transitable_para_en
 
 Convierta los códigos numéricos en objetos de las clases de terreno.
 
-Fase 2 – Jugador (movimiento + energía)
+
+
+
+Fase 2 – Jugador (movimiento + energía)(LISTO)
 
 Objetivo: cumplir con movimiento y barra de energía.
 
@@ -103,6 +106,9 @@ Mostrar en pantalla (barra, texto o ambos) el nivel de energía siempre visible.
 Commit
 
 Mensaje tipo: Implementar clase Jugador con movimiento y energía.
+
+
+
 
 Fase 3 – Enemigos (clase Enemigo)
 
@@ -145,6 +151,9 @@ Después de 10 segundos, reaparecer en una nueva posición válida.
 Commit
 
 Agregar clase Enemigo y movimiento básico.
+
+
+
 
 Fase 4 – Lógica de los modos de juego
 4.1 Modo Escapa
@@ -195,6 +204,9 @@ Si un cazador llega a una salida → el jugador pierde X puntos.
 
 Si el jugador lo atrapa antes de que escape → gana el doble de lo que habría perdido. (Definir fórmula exacta.)
 
+
+
+
 Fase 5 – Trampas (modo Escapa)
 
 Objetivo: implementar todas las condiciones de uso de trampas.
@@ -238,6 +250,9 @@ Asegurarse de que:
 No haya bugs de colisión (enemigo + trampa + jugador).
 
 No haya respawns en casillas imposibles.
+
+
+
 
 Fase 6 – Interfaz, registro de jugadores y HUD
 
@@ -287,6 +302,9 @@ Tiempo (al menos en Modo Escapa).
 
 Barra de energía.
 
+
+
+
 Fase 7 – Sistema de puntajes y Top 5
 
 Objetivo: rankings separados por modo, actualizados automáticamente.
@@ -321,6 +339,9 @@ Mostrar Top 5 – Modo Cazador.
 
 Incluir nombre + puntaje.
 
+
+
+
 Fase 8 – Dificultad y balance
 
 Objetivo: ajustar la sensación de juego y que cuadre con la rúbrica (dificultad y balance).
@@ -346,6 +367,9 @@ Probar:
 ¿Cuánto tarda en promedio una partida?
 
 ¿Se siente justa la penalización/recompensa?
+
+
+
 
 Fase 9 – Documentación y diagrama de clases
 
